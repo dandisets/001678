@@ -3,7 +3,10 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.10/context.json
-about: []
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0008930
+  name: somatosensory cortex
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -42,6 +45,7 @@ contributor:
   - name: Sunnybrook Research Institute
     schemaKey: Affiliation
   email: monica.bellvila@mail.utoronto.ca
+  identifier: 0009-0005-0809-558X
   includeInCitation: true
   name: Bell Vila, Monica
   roleName:
@@ -56,6 +60,7 @@ contributor:
 - affiliation:
   - name: Sunnybrook Research Institute
     schemaKey: Affiliation
+  identifier: 0000-0003-4464-3887
   includeInCitation: true
   name: Koletar, Margaret
   roleName:
@@ -66,6 +71,7 @@ contributor:
 - affiliation:
   - name: Sunnybrook Research Institute
     schemaKey: Affiliation
+  identifier: 0009-0004-7628-1678
   includeInCitation: true
   name: Dorr, Adrienne
   roleName:
@@ -74,6 +80,7 @@ contributor:
 - affiliation:
   - name: Sunnybrook Research Institute
     schemaKey: Affiliation
+  identifier: 0000-0002-7265-3639
   includeInCitation: true
   name: Trevisiol, Andrea
   roleName:
@@ -85,6 +92,7 @@ contributor:
     schemaKey: Affiliation
   - name: University of Toronto
     schemaKey: Affiliation
+  identifier: 0000-0001-5880-0818
   includeInCitation: true
   name: Goubran, Maged
   roleName:
@@ -97,6 +105,7 @@ contributor:
     schemaKey: Affiliation
   - name: Hospital for Sick Children
     schemaKey: Affiliation
+  identifier: 0000-0002-4461-283X
   includeInCitation: true
   name: Sled, John G.
   roleName:
@@ -108,6 +117,7 @@ contributor:
     schemaKey: Affiliation
   - name: MetaCell
     schemaKey: Affiliation
+  identifier: 0000-0002-0434-2548
   includeInCitation: true
   name: Bazzigaluppi, Paolo
   roleName:
@@ -123,6 +133,7 @@ contributor:
   - name: University of Toronto
     schemaKey: Affiliation
   email: bojana.stefanovic@utoronto.ca
+  identifier: 0000-0002-8439-7601
   includeInCitation: true
   name: Stefanovic, Bojana
   roleName:
@@ -137,11 +148,13 @@ contributor:
   - dcite:Supervision
   schemaKey: Person
 - awardNumber: PJT173409
+  identifier: https://ror.org/01gavpb45
   name: Canadian Institutes of Health Research (CIHR)
   roleName:
   - dcite:Funder
   schemaKey: Organization
 - awardNumber: R01AG084681
+  identifier: https://ror.org/01cwqze88
   name: National Institutes of Health (NIH)
   roleName:
   - dcite:Funder
